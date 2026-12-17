@@ -27,16 +27,3 @@ The program does not build with Visual Studio, because Windows has no X11 header
 
 1. In PowerShell (as administrator), run `wsl --install`, then restart. If WSL is already installed, run `wsl --update`.
 2. Open Ubuntu, go to the project folder and follow the Ubuntu steps above.
-
-## Controls
-
-| Action | Input |
-|---|---|
-| Select a cell | Mouse click or arrow keys |
-| Enter a number | 1–9 |
-| Erase a cell | 0, Backspace or Delete |
-| Check the board | C or “Check” |
-| Solve | S or “Solve” |
-| Next puzzle | N or “New” |
-| Clear all your entries | R or “Clear” |
-| Quit | Q, Esc or “Quit” |
